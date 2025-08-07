@@ -1,0 +1,56 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Steelbazaar RAG Chat Agent Demo</title>
+
+	<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+	<style>
+		body {
+			font-family: system-ui, sans-serif;
+			background-color: #f9f9f9;
+			margin: 0;
+			padding: 2rem;
+			color: #333;
+		}
+		.container {
+			max-width: 800px;
+			margin: 0 auto;
+			background: #fff;
+			padding: 2rem;
+			border-radius: 8px;
+			box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+		}
+		h1 {
+			color: #005c99;
+		}
+		p {
+			font-size: 1.1rem;
+			line-height: 1.6;
+		}
+	</style>
+</head>
+<body>
+	<div class="container">
+		<h1>Steelbazaar RAG Chat Agent Demo</h1>
+		<p>
+			This customer support agent has been trained on the basic information about Steelbazaar. 
+			Please ask it about Steelbazaar’s products, services, onboarding process, contact information, and more.
+		</p>
+		<div id="n8n-chat-root" style="margin-top: 2rem;"></div>
+	</div>
+
+	<script type="module">
+		import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+		createChat({
+			webhookUrl: 'https://growth.truebusinessdesign.com/webhook/7f293939-4a71-4733-9247-99c249c03517/chat',
+			initialMessages: [
+				'Hi there! 👋'
+			]
+		});
+	</script>
+</body>
+</html>
